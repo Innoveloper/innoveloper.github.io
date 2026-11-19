@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <link rel="canonical" href="https://www.innoveloper.com/case_studies.html">
 
@@ -30,7 +31,8 @@
     <meta name="robots" content="index, follow">
     <meta name="theme-color" content="#0d121e">
 
-    <meta name="description" content="See how Innoveloper built RaktaCare (blood donation app), Sonik Mobility EV app, Copiet(Printing Shop Management), and more. Real projects, real results.">
+    <meta name="description"
+        content="Explore Innoveloper case studies: Whiteseed Nutrition (Shopify Liquid), RaktaCare, Nyalkaran Rice Mill, Fish Aqua Farming (3D Animation), BannersPrime, Diyara, and more.">
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -40,34 +42,38 @@
     <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
     <meta name="apple-mobile-web-app-title" content="Innoveloper" />
     <link rel="manifest" href="/favicon/site.webmanifest" />
-    <title>Case Studies – RaktaCare, Copiet & More | Innoveloper</title>
+    <title>Case Studies – Whiteseed, RaktaCare, Nyalkaran & More | Innoveloper</title>
 
     <!-- Open Graph Tags -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.innoveloper.com/case_studies.html">
-    <meta property="og:title" content="Case Studies – RaktaCare, Copiet & More | Innoveloper">
-    <meta property="og:description" content="See how Innoveloper built RaktaCare (blood donation app), Sonik Mobility EV app, Copiet(Printing Shop Management), and more. Real projects, real results.">
+    <meta property="og:title" content="Case Studies – Whiteseed, RaktaCare, Nyalkaran & More | Innoveloper">
+    <meta property="og:description"
+        content="Explore Innoveloper case studies: Whiteseed Nutrition (Shopify Liquid), RaktaCare, Nyalkaran Rice Mill, Fish Aqua Farming (3D Animation), BannersPrime, Diyara, and more.">
     <meta property="og:image" content="https://www.innoveloper.com/image/og-banner.png">
 
     <!-- Twitter Card Tags -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Case Studies – RaktaCare, Copiet & More | Innoveloper">
-    <meta name="twitter:description" content="See how Innoveloper built RaktaCare (blood donation app), Sonik Mobility EV app, Copiet(Printing Shop Management), and more. Real projects, real results.">
+    <meta name="twitter:title" content="Case Studies – Whiteseed, RaktaCare, Nyalkaran & More | Innoveloper">
+    <meta name="twitter:description"
+        content="Explore Innoveloper case studies: Whiteseed Nutrition (Shopify Liquid), RaktaCare, Nyalkaran Rice Mill, Fish Aqua Farming (3D Animation), BannersPrime, Diyara, and more.">
     <meta name="twitter:image" content="https://www.innoveloper.com/image/og-banner.png">
 
     <link rel="stylesheet" href="style.css">
     <!-- Required Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
     <style>
         /* Smooth grid transitions */
         #case-studies-main {
             transition: all 0.3s ease;
         }
-        
+
         #case-studies-main .card {
             transition: opacity 0.3s ease, transform 0.3s ease;
         }
-        
+
         /* Responsive grid adjustments - Desktop - Flexible Bento Grid */
         @media (min-width: 1025px) {
             #case-studies-main {
@@ -78,7 +84,7 @@
                 align-items: stretch;
                 grid-auto-flow: row dense;
             }
-            
+
             /* Ensure proper alignment and spacing */
             #case-studies-main .card {
                 min-height: 200px;
@@ -86,70 +92,71 @@
                 flex-direction: column;
                 height: 100%;
             }
-            
+
             /* Testimonial card - adjusted for content */
             #case-studies-main .card:first-child {
                 grid-row: span 1;
                 min-height: auto;
             }
-            
+
             /* Process and Retention cards - medium height */
             #case-studies-main .card[id="process-card-btn"],
             #case-studies-main .card[style*="User Retention"] {
                 grid-row: span 1;
                 min-height: 250px;
             }
-            
+
             /* Large case study cards - adjusted for content without images */
             #case-studies-main .card[style*="grid-column: span 6"]:not(:first-child) {
                 grid-row: span 1;
                 min-height: auto;
             }
-            
+
             /* Small case study cards */
             #case-studies-main .card[style*="grid-column: span 3"]:not([id="process-card-btn"]):not([style*="User Retention"]) {
                 grid-row: span 1;
                 min-height: 350px;
             }
-            
+
             /* Cards with row direction - adjusted for content */
             #case-studies-main .card[style*="flex-direction: row"] {
                 grid-row: span 1;
                 min-height: auto;
             }
-            
+
             /* CTA card at end */
             #case-studies-main .card[style*="order: 999"] {
                 grid-row: span 1;
                 min-height: 250px;
             }
         }
-        
+
         /* Tablet adjustments */
         @media (max-width: 1024px) and (min-width: 769px) {
             #case-studies-main {
                 grid-template-columns: repeat(6, 1fr);
                 gap: 20px;
             }
-            
+
             #case-studies-main .card[style*="grid-column: span 6"] {
                 grid-column: span 6 !important;
             }
+
             #case-studies-main .card[style*="grid-column: span 3"] {
                 grid-column: span 3 !important;
             }
-            
+
             /* Ensure cards maintain proper layout */
             #case-studies-main .card {
                 min-height: auto;
             }
-            
+
             #case-studies-main .card[style*="flex-direction: row"] {
                 flex-direction: column !important;
                 min-height: 350px;
             }
         }
-        
+
         /* Mobile adjustments */
         @media (max-width: 768px) {
             #case-studies-main {
@@ -157,7 +164,7 @@
                 flex-direction: column;
                 gap: 16px;
             }
-            
+
             #case-studies-main .card {
                 width: 100%;
                 min-height: auto;
@@ -165,11 +172,11 @@
                 flex-direction: column;
                 order: 0;
             }
-            
+
             #case-studies-main .card[style*="flex-direction: row"] {
                 flex-direction: column !important;
             }
-            
+
             /* Ensure images scale properly */
             #case-studies-main .card img {
                 width: 100%;
@@ -177,52 +184,76 @@
                 max-height: 250px;
                 object-fit: cover;
             }
-            
+
             /* Adjust card padding for mobile */
             #case-studies-main .card {
                 padding: 20px;
             }
-            
+
             /* Ensure text is readable */
             #case-studies-main .card h2 {
                 font-size: 1.5rem;
             }
-            
+
             #case-studies-main .card p {
                 font-size: 0.9rem;
             }
-            
+
             /* Ensure CTA card appears at end */
             #case-studies-main .card[style*="order: 999"] {
                 order: 999;
             }
         }
-        
+
         /* Small mobile adjustments */
         @media (max-width: 480px) {
             #case-studies-main {
                 gap: 12px;
             }
-            
+
             #case-studies-main .card {
                 padding: 16px;
             }
-            
+
             #case-studies-main .card h2 {
                 font-size: 1.3rem;
             }
         }
 
         /* Specific page overrides */
-        .hero-section { text-align: center; padding: 60px 0 80px; }
-        .main-title { font-size: 5rem; font-weight: 500; margin-bottom: 20px; }
-        .main-title span { font-family: 'Playfair Display', serif; color: var(--primary-blue); font-style: italic; }
+        .hero-section {
+            text-align: center;
+            padding: 60px 0 80px;
+        }
+
+        .main-title {
+            font-size: 5rem;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+
+        .main-title span {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-blue);
+            font-style: italic;
+        }
 
 
 
 
-        .stat-number { font-size: 3.5rem; font-weight: 700; margin-bottom: 5px; }
-        .testimonial-quote { font-size: 1.5rem; line-height: 1.4; font-style: italic; color: var(--text-main); margin-bottom: 25px; }
+        .stat-number {
+            font-size: 3.5rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+        }
+
+        .testimonial-quote {
+            font-size: 1.5rem;
+            line-height: 1.4;
+            font-style: italic;
+            color: var(--text-main);
+            margin-bottom: 25px;
+        }
 
         /* Social Icons Styling */
         .social-icon {
@@ -235,440 +266,422 @@
             justify-content: center;
             transition: 0.3s;
         }
-        .social-icon:hover { background: var(--primary-blue); transform: translateY(-3px); }
-        .social-icon svg { width: 18px; fill: white; }
+
+        .social-icon:hover {
+            background: var(--primary-blue);
+            transform: translateY(-3px);
+        }
+
+        .social-icon svg {
+            width: 18px;
+            fill: white;
+        }
 
         @media (max-width: 1024px) {
-            .main-title { font-size: 3.5rem; }
+            .main-title {
+                font-size: 3.5rem;
+            }
         }
     </style>
 </head>
+
 <body>
 
-<div class="container">
-    <!-- Navigation Component -->
-    <div id="navigation"></div>
+    <div class="container">
+        <!-- Navigation Component -->
+        <div id="navigation"></div>
 
-    <!-- Hero Section -->
-    <section class="hero-section" id="hero-section">
-        <div class="badge">PREMIUM CASE STUDIES</div>
-        <h3 class="main-title">Our Work: Apps & Websites <span>Built to Last.</span></h3>
-        <p class="hero-desc" style="margin: 0 auto;">
-            A curated selection of digital transformation and engineering excellence. We don't just build software; we engineer legacy.
-        </p>
-    </section>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero-section">
+            <div class="badge">PREMIUM CASE STUDIES</div>
+            <h3 class="main-title">Our Work: Apps & Websites <span>Built to Last.</span></h3>
+            <p class="hero-desc" style="margin: 0 auto;">
+                A curated selection of digital transformation and engineering excellence. We don't just build software;
+                we engineer legacy.
+            </p>
+        </section>
 
 
-    <!-- Process View (Hidden by default) -->
-    <div id="process-view" class="process-view-container" style="display: none;">
-        <div class="process-view-wrapper">
-            <a href="case_studies.html" class="back-button-process">← Back to Case Studies</a>
-            <div class="process-header">
-                <div class="process-badge">OUR METHODOLOGY</div>
-                <h1 class="process-title">The Visionary Journey</h1>
-                <p class="process-subtitle">A seamless transition from abstract concept to high-performance deployment, powered by precision engineering.</p>
-            </div>
-            <div class="process-snake-container">
-                <div class="process-step process-step-right" data-step="1">
-                    <div class="process-step-number-large">01</div>
-                    <div class="process-step-content">
-                        <div class="step-icon-box">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
-                        </div>
-                        <h2>Strategic Discovery</h2>
-                        <p>Before a single line of code is written, we analyze the core problem. We look at your goals through a lens of effectiveness and scalability. If it doesn't solve a real problem, we don't build it.</p>
-                    </div>
-                    <div class="process-dot process-dot-right"></div>
+        <!-- Process View (Hidden by default) -->
+        <div id="process-view" class="process-view-container" style="display: none;">
+            <div class="process-view-wrapper">
+                <a href="case_studies.html" class="back-button-process">← Back to Case Studies</a>
+                <div class="process-header">
+                    <div class="process-badge">OUR METHODOLOGY</div>
+                    <h1 class="process-title">The Visionary Journey</h1>
+                    <p class="process-subtitle">A seamless transition from abstract concept to high-performance
+                        deployment, powered by precision engineering.</p>
                 </div>
-                <div class="process-step process-step-left" data-step="2">
-                    <div class="process-step-number-large">02</div>
-                    <div class="process-step-content">
-                        <div class="step-icon-box">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
+                <div class="process-snake-container">
+                    <div class="process-step process-step-right" data-step="1">
+                        <div class="process-step-number-large">01</div>
+                        <div class="process-step-content">
+                            <div class="step-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <h2>Strategic Discovery</h2>
+                            <p>Before a single line of code is written, we analyze the core problem. We look at your
+                                goals through a lens of effectiveness and scalability. If it doesn't solve a real
+                                problem, we don't build it.</p>
                         </div>
-                        <h2>Architecture & UI/UX</h2>
-                        <p>We create high-fidelity wireframes and user journeys that prioritize the modern user. Our design philosophy is "clean and intuitive"—ensuring your users get from point A to point B without friction.</p>
+                        <div class="process-dot process-dot-right"></div>
                     </div>
-                    <div class="process-dot process-dot-left"></div>
-                </div>
-                <div class="process-step process-step-right" data-step="3">
-                    <div class="process-step-number-large">03</div>
-                    <div class="process-step-content">
-                        <div class="step-icon-box">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
-                                <path d="M12 1V6M12 18V23M1 12H6M18 12H23" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
-                            </svg>
+                    <div class="process-step process-step-left" data-step="2">
+                        <div class="process-step-number-large">02</div>
+                        <div class="process-step-content">
+                            <div class="step-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 6H20M4 12H20M4 18H20" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h2>Architecture & UI/UX</h2>
+                            <p>We create high-fidelity wireframes and user journeys that prioritize the modern user. Our
+                                design philosophy is "clean and intuitive"—ensuring your users get from point A to point
+                                B without friction.</p>
                         </div>
-                        <h2>Agile Development</h2>
-                        <p>Using the latest frameworks (React, Next.js, Node.js, Flutter), we build your product in sprints. You get regular updates and a transparent look at the codebase. We build for 10 million users, even if you're starting with ten.</p>
+                        <div class="process-dot process-dot-left"></div>
                     </div>
-                    <div class="process-dot process-dot-right"></div>
-                </div>
-                <div class="process-step process-step-left" data-step="4">
-                    <div class="process-step-number-large">04</div>
-                    <div class="process-step-content">
-                        <div class="step-icon-box">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
-                                <rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="2"/>
-                                <rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
-                                <rect x="14" y="14" width="7" height="7" stroke="currentColor" stroke-width="2"/>
-                            </svg>
+                    <div class="process-step process-step-right" data-step="3">
+                        <div class="process-step-number-large">03</div>
+                        <div class="process-step-content">
+                            <div class="step-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2" />
+                                    <path d="M12 1V6M12 18V23M1 12H6M18 12H23" stroke="currentColor" stroke-width="2"
+                                        stroke-linecap="round" />
+                                </svg>
+                            </div>
+                            <h2>Agile Development</h2>
+                            <p>Using the latest frameworks (React, Next.js, Node.js, Flutter), we build your product in
+                                sprints. You get regular updates and a transparent look at the codebase. We build for 10
+                                million users, even if you're starting with ten.</p>
                         </div>
-                        <h2>Radical QA & Stress Testing</h2>
-                        <p>We put every build through rigorous testing—automated and manual. We check for security vulnerabilities, load speed, and cross-platform performance to ensure your launch is flawless.</p>
+                        <div class="process-dot process-dot-right"></div>
                     </div>
-                    <div class="process-dot process-dot-left"></div>
-                </div>
-                <div class="process-step process-step-right" data-step="5">
-                    <div class="process-step-number-large">05</div>
-                    <div class="process-step-content">
-                        <div class="step-icon-box">
-                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path d="M4.5 16.5C4.5 16.5 6 14 12 14C18 14 19.5 16.5 19.5 16.5M4.5 16.5L2 19.5M19.5 16.5L22 19.5M12 4.5L12 10.5M12 10.5L15 7.5M12 10.5L9 7.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                            </svg>
+                    <div class="process-step process-step-left" data-step="4">
+                        <div class="process-step-number-large">04</div>
+                        <div class="process-step-content">
+                            <div class="step-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <rect x="3" y="3" width="7" height="7" stroke="currentColor" stroke-width="2" />
+                                    <rect x="14" y="3" width="7" height="7" stroke="currentColor" stroke-width="2" />
+                                    <rect x="3" y="14" width="7" height="7" stroke="currentColor" stroke-width="2" />
+                                    <rect x="14" y="14" width="7" height="7" stroke="currentColor" stroke-width="2" />
+                                </svg>
+                            </div>
+                            <h2>Radical QA & Stress Testing</h2>
+                            <p>We put every build through rigorous testing—automated and manual. We check for security
+                                vulnerabilities, load speed, and cross-platform performance to ensure your launch is
+                                flawless.</p>
                         </div>
-                        <h2>Deployment & Evolution</h2>
-                        <p>We handle the cloud deployment (AWS/GCP/Azure) and ensure your system is live and stable. But we don't disappear after launch. We monitor performance and scale your product as your business grows.</p>
+                        <div class="process-dot process-dot-left"></div>
                     </div>
-                    <div class="process-dot process-dot-right"></div>
+                    <div class="process-step process-step-right" data-step="5">
+                        <div class="process-step-number-large">05</div>
+                        <div class="process-step-content">
+                            <div class="step-icon-box">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg">
+                                    <path
+                                        d="M4.5 16.5C4.5 16.5 6 14 12 14C18 14 19.5 16.5 19.5 16.5M4.5 16.5L2 19.5M19.5 16.5L22 19.5M12 4.5L12 10.5M12 10.5L15 7.5M12 10.5L9 7.5"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round" />
+                                </svg>
+                            </div>
+                            <h2>Deployment & Evolution</h2>
+                            <p>We handle the cloud deployment (AWS/GCP/Azure) and ensure your system is live and stable.
+                                But we don't disappear after launch. We monitor performance and scale your product as
+                                your business grows.</p>
+                        </div>
+                        <div class="process-dot process-dot-right"></div>
+                    </div>
                 </div>
             </div>
         </div>
+
+        <!-- Case Studies Grid -->
+        <main class="page-grid" id="case-studies-main"
+            style="display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; grid-auto-flow: row dense; grid-auto-rows: minmax(200px, auto);">
+
+            <!-- Testimonial Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: space-between;">
+                <svg width="32" height="24" viewBox="0 0 22 17" fill="var(--primary-blue)"
+                    style="opacity: 0.95; display: block; margin-bottom: 12px; flex-shrink: 0;">
+                    <path
+                        d="M0 0h8v8H4.2c0 2.8 1.3 5 3.3 6.2L6 16c-3-1.8-4-4.5-4-8H0V0zm12 0h8v8h-3.8c0 2.8 1.3 5 3.3 6.2L18 16c-3-1.8-4-4.5-4-8h-2V0z" />
+                </svg>
+                <p class="testimonial-quote" style="margin-bottom: 0; padding: 0 10px;">Innoveloper didn't just write
+                    code; they completely re-architected how we think about our user journey.</p>
+                <svg width="32" height="24" viewBox="0 0 22 17" fill="var(--primary-blue)"
+                    style="opacity: 0.95; display: block; margin-top: 12px; align-self: flex-end; transform: scaleX(-1); flex-shrink: 0;">
+                    <path
+                        d="M0 0h8v8H4.2c0 2.8 1.3 5 3.3 6.2L6 16c-3-1.8-4-4.5-4-8H0V0zm12 0h8v8h-3.8c0 2.8 1.3 5 3.3 6.2L18 16c-3-1.8-4-4.5-4-8h-2V0z" />
+                </svg>
+            </div>
+
+            <!-- Process Card -->
+            <div id="process-card-btn" data-process-button="true" class="card service-card"
+                style="grid-column: span 3; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.3s;">
+                <div style="display: flex; justify-content: space-between; align-items: flex-start;">
+                    <div class="logo-icon"
+                        style="width:40px; height:40px; background: rgba(255,255,255,0.05); font-size: 1.2rem; margin-bottom: 20px;">
+                        &lt; &gt;</div>
+                    <div style="color: var(--text-dim); font-size: 1.2rem;">↗</div>
+                </div>
+                <div>
+                    <h3 style="margin-bottom: 10px;">Our Process</h3>
+                    <p style="color: var(--text-dim); font-size: 0.85rem;">Explore how we go from concept to scalable
+                        code.</p>
+                </div>
+            </div>
+
+            <!-- Retention Stat Card -->
+            <div class="card animated-number-card"
+                style="grid-column: span 3; display: flex; flex-direction: column; justify-content: space-between;"
+                data-number-value="75" data-number-suffix="%">
+                <div style="margin-bottom: 20px;">
+                    <div class="stat-number animated-number case-stat-title" style="font-weight: 700; line-height: 1;">
+                        <span class="number-value">0</span><span class="number-suffix">%</span></div>
+                    <p
+                        style="color: var(--text-dim); font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-top: 10px;">
+                        User Retention</p>
+                </div>
+                <div class="progress-container" style="width: 100%; margin-top: auto;">
+                    <div class="progress-fill" style="width: 75%;"></div>
+                </div>
+            </div>
+
+            <!-- Raktacare Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/raktacare-poster.png"
+                    alt="RaktaCare blood donation app developed by Innoveloper using Kotlin Multiplatform"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
+
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge" style="margin:0;">Healthcare</span>
+                    <span class="badge" style="margin:0;">KMP</span>
+                    <span class="badge" style="margin:0;">Cross-Platform</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Raktacare</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    RaktaCare is a cross-platform blood donation app built by Innoveloper using Kotlin Multiplatform
+                    (KMP). It connects blood donors with patients in emergency across India, solving a critical
+                    healthcare problem with modern mobile technology.
+                </p>
+            </div>
+
+            <!-- Sonik Mobility Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/sonik-mobility-poster.png"
+                    alt="Sonik Mobility EV charger app built by Innoveloper for electric vehicle owners in India"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
+
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge" style="margin:0;">EV</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Sonik Mobility</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">Sonik Mobility is committed to
+                    establishing the largest network of EV chargers in India. Our app allows users to locate fast
+                    charging stations, charge their EVs, make hassle-free payments, leave reviews, and connect with
+                    other plug-in EV vehicle owners.</p>
+            </div>
+
+            <!-- Whiteseed Nutrition Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/whiteseednutrition.com_.png"
+                    alt="Whiteseed Nutrition - Shopify redesign and custom Liquid development for wellness and omega-3 brand"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge" style="margin:0;">Wellness</span>
+                    <span class="badge" style="margin:0;">Shopify</span>
+                    <span class="badge" style="margin:0;">Liquid</span>
+                    <span class="badge badge-filled"
+                        style="margin:0; background: var(--primary-blue); color: white; border: none;">E-Commerce</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Whiteseed Nutrition</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    Whiteseed Nutrition is a premium wellness brand offering omega-3 and specialized nutrition
+                    supplements. Innoveloper executed a complete Shopify store redesign coupled with advanced
+                    functionality built in Shopify Liquid — engineering customized product feature sections, dynamic
+                    nutrition facts, bundle upsells, and a frictionless checkout flow.
+                </p>
+            </div>
+
+            <!-- Fish Aqua Farming Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/fishaquafarming.com_ (1).png"
+                    alt="Fish Aqua Farming website with 3D animation built in HTML, CSS, and JS"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge" style="margin:0;">3D Animation</span>
+                    <span class="badge" style="margin:0;">HTML / CSS / JS</span>
+                    <span class="badge" style="margin:0;">Aquaculture</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Fish Aqua Farming</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    Fish Aqua Farming is an advanced aquaculture and fish breeding enterprise. Innoveloper developed a
+                    custom website built in HTML, CSS, and JavaScript, integrated with fluid 3D animations and
+                    interactive visual components that highlight sustainable fish farming techniques, pond
+                    infrastructure, and breeding science.
+                </p>
+            </div>
+
+            <!-- Nyalkaran Rice Mill Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/nyalkaranricemill.com_.png"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="Nyalkaran Rice Mill custom website built in HTML, CSS, and JavaScript">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Custom
+                        Web</span>
+                    <span class="badge" style="margin:0;">Agro-Tech</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Nyalkaran Rice Mill</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    Custom-built from scratch with clean HTML, CSS, and vanilla JavaScript for Nyalkaran Rice Mill.
+                    Innoveloper conceptualized and delivered suggested industrial features, grain processing workflows,
+                    rice variety catalogues, and an easy quotation inquiry flow.
+                </p>
+            </div>
+
+            <!-- BannersPrime Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/www.bannersprime.com_.png"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="BannersPrime printing company website built on Shopify">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Shopify</span>
+                    <span class="badge" style="margin:0;">Printing</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">BannersPrime</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    A high-performance e-commerce platform built on Shopify for BannersPrime, a commercial printing and
+                    signage company. Features custom banner dimension selectors, material specification options, bulk
+                    order pricing tiers, and rapid turnaround ordering.
+                </p>
+            </div>
+
+            <!-- Diyara Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/diyara.co.in_ (1).png"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="Diyara luxury perfume brand e-commerce store built on Shopify">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Shopify</span>
+                    <span class="badge" style="margin:0;">Fragrance</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Diyara</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    A luxury artisanal perfume brand website created on Shopify for Diyara. Featuring evocative
+                    fragrance storytelling, fragrance notes discovery (top, middle, base notes), an elegant visual
+                    aesthetic, and an effortless mobile checkout experience.
+                </p>
+            </div>
+
+            <!-- AuraSources Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/aurasources.in.jpeg"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="AuraSources natural stone bracelet brand on Shopify">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Shopify</span>
+                    <span class="badge" style="margin:0;">Jewelry</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">AuraSources</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
+                    A tailored Shopify storefront crafted for AuraSources, a brand specializing in natural stone
+                    bracelets and healing crystals. Designed with crystal meaning guides, bead diameter selectors,
+                    customer review integration, and speedy cart conversion.
+                </p>
+            </div>
+
+            <!-- Copiet Card -->
+            <div class="card" style="grid-column: span 3; display: flex; flex-direction: column;">
+                <img src="image/copiet.innoveloper.com_.png"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="Copiet is a streamlined web application designed for busy shopkeepers who want to eliminate the clutter of manual file management.">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Web App</span>
+                </div>
+                <h2>Copiet</h2>
+                <p class="hero-desc" style="font-size: 0.95rem;">
+                    Copiet is a smart printing shop management web app developed by Innoveloper in Ahmedabad. Customers
+                    scan a QR code to upload PDFs and images — the shopkeeper receives and prints instantly. A
+                    practical, no-friction solution for print shops across India.
+                </p>
+            </div>
+
+
+
+            <!-- OE-XPERT Card -->
+            <div class="card service-card" style="grid-column: span 3; display: flex; flex-direction: column;">
+                <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80"
+                    style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;"
+                    alt="OE-XPERT">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Software</span>
+                </div>
+                <h2>OE-XPERT</h2>
+                <p class="hero-desc" style="font-size: 0.95rem;">Provides complete control over your team's Operational
+                    Excellence Skill Analysis and puts your personal best to work towards achieving world-class
+                    manufacturing.</p>
+            </div>
+
+            <!-- CTA Card - Moved to end -->
+            <div class="card start-project-card"
+                style="grid-column: span 3; order: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+                <div
+                    style="background: rgba(255,255,255,0.15); width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
+                        <path
+                            d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                    </svg>
+                </div>
+                <h3 style="margin-bottom: 10px; font-weight: 700; font-size: 1.5rem;">Ready to Innovate?</h3>
+                <p style="font-size: 0.85rem; opacity: 0.85; margin-bottom: 20px;">Let's build your success story.</p>
+                <a href="contact_us.html" class="btn-book"
+                    style="background: white; color: var(--primary-blue); padding: 10px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); white-space: nowrap; font-size: 0.8rem;">
+                    Get in Touch <span style="font-weight: 400;">→</span>
+                </a>
+            </div>
+
+        </main>
+
+        <!-- Footer Component -->
+        <div id="footer"></div>
     </div>
 
-    <!-- Case Studies Grid -->
-    <main class="page-grid" id="case-studies-main" style="display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; grid-auto-flow: row dense; grid-auto-rows: minmax(200px, auto);">
-
-        <!-- Testimonial Card -->
-        <div class="card" style="grid-column: span 6; display: flex; flex-direction: column; justify-content: space-between;">
-            <svg width="32" height="24" viewBox="0 0 22 17" fill="var(--primary-blue)" style="opacity: 0.95; display: block; margin-bottom: 12px; flex-shrink: 0;">
-                <path d="M0 0h8v8H4.2c0 2.8 1.3 5 3.3 6.2L6 16c-3-1.8-4-4.5-4-8H0V0zm12 0h8v8h-3.8c0 2.8 1.3 5 3.3 6.2L18 16c-3-1.8-4-4.5-4-8h-2V0z"/>
-            </svg>
-            <p class="testimonial-quote" style="margin-bottom: 0; padding: 0 10px;">Innoveloper didn't just write code; they completely re-architected how we think about our user journey.</p>
-            <svg width="32" height="24" viewBox="0 0 22 17" fill="var(--primary-blue)" style="opacity: 0.95; display: block; margin-top: 12px; align-self: flex-end; transform: scaleX(-1); flex-shrink: 0;">
-                <path d="M0 0h8v8H4.2c0 2.8 1.3 5 3.3 6.2L6 16c-3-1.8-4-4.5-4-8H0V0zm12 0h8v8h-3.8c0 2.8 1.3 5 3.3 6.2L18 16c-3-1.8-4-4.5-4-8h-2V0z"/>
-            </svg>
-        </div>
-
-        <!-- Process Card -->
-        <div id="process-card-btn" data-process-button="true" class="card service-card" style="grid-column: span 3; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: all 0.3s;">
-            <div style="display: flex; justify-content: space-between; align-items: flex-start;">
-                <div class="logo-icon" style="width:40px; height:40px; background: rgba(255,255,255,0.05); font-size: 1.2rem; margin-bottom: 20px;">&lt; &gt;</div>
-                <div style="color: var(--text-dim); font-size: 1.2rem;">↗</div>
-            </div>
-            <div>
-                <h3 style="margin-bottom: 10px;">Our Process</h3>
-                <p style="color: var(--text-dim); font-size: 0.85rem;">Explore how we go from concept to scalable code.</p>
-            </div>
-        </div>
-
-        <!-- Retention Stat Card -->
-        <div class="card animated-number-card" style="grid-column: span 3; display: flex; flex-direction: column; justify-content: space-between;" data-number-value="75" data-number-suffix="%">
-            <div style="margin-bottom: 20px;">
-                <div class="stat-number animated-number case-stat-title" style="font-weight: 700; line-height: 1;"><span class="number-value">0</span><span class="number-suffix">%</span></div>
-                <p style="color: var(--text-dim); font-size: 0.75rem; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; margin-top: 10px;">User Retention</p>
-            </div>
-            <div class="progress-container" style="width: 100%; margin-top: auto;"><div class="progress-fill" style="width: 75%;"></div></div>
-        </div>
-
-        <!-- Raktacare Card -->
-        <div class="card" style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
-            <img src="image/raktacare-poster.png" alt="RaktaCare blood donation app developed by Innoveloper using Kotlin Multiplatform" style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
-
-            <div class="tag-container" style="display: flex; gap: 8px; margin-bottom: 15px;">
-                <span class="badge" style="margin:0;">Healthcare</span>
-                <span class="badge" style="margin:0;">KMP</span>
-                <span class="badge" style="margin:0;">Cross-Platform</span>
-            </div>
-            <h2 style="margin-bottom: 15px;">Raktacare</h2>
-            <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
-                RaktaCare is a cross-platform blood donation app built by Innoveloper using Kotlin Multiplatform (KMP). It connects blood donors with patients in emergency across India, solving a critical healthcare problem with modern mobile technology.
-            </p>
-        </div>
-
-        <!-- Copiet Card -->
-        <div class="card" style="grid-column: span 3; display: flex; flex-direction: column;">
-            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;" alt="Copiet is a streamlined web application designed for busy shopkeepers who want to eliminate the clutter of manual file management.">
-            <div class="tag-container" style="display: flex; gap: 8px; margin-bottom: 15px;">
-                <span class="badge badge-filled" style="margin: 0; background: var(--primary-blue); color: white; border: none;">Web App</span>
-            </div>
-            <h2>Copiet</h2>
-            <p class="hero-desc" style="font-size: 0.95rem;">
-                Copiet is a smart printing shop management web app developed by Innoveloper in Ahmedabad. Customers scan a QR code to upload PDFs and images — the shopkeeper receives and prints instantly. A practical, no-friction solution for print shops across India.
-            </p>
-        </div>
-
-        <!-- Sonik Mobility Card -->
-        <div class="card" style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
-            <img src="image/sonik-mobility-poster.png" alt="Sonik Mobility EV charger app built by Innoveloper for electric vehicle owners in India" style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
-
-            <div class="tag-container" style="display: flex; gap: 8px; margin-bottom: 15px;">
-                <span class="badge" style="margin:0;">EV</span>
-            </div>
-            <h2 style="margin-bottom: 15px;">Sonik Mobility</h2>
-            <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">Sonik Mobility is committed to establishing the largest network of EV chargers in India. Our app allows users to locate fast charging stations, charge their EVs, make hassle-free payments, leave reviews, and connect with other plug-in EV vehicle owners.</p>
-        </div>
-
-        <!-- Baghdadi Sooq Card -->
-        <div class="card" style="grid-column: span 3; display: flex; flex-direction: column;">
-            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;" alt="Baghdadi Sooq">
-            <div class="tag-container" style="display: flex; gap: 8px; margin-bottom: 15px;">
-                <span class="badge badge-filled" style="margin: 0; background: var(--primary-blue); color: white; border: none;">E-Commerce</span>
-            </div>
-            <h2>Baghdadi Sooq</h2>
-            <p class="hero-desc" style="font-size: 0.95rem;">An e-shopping application in Iraq affiliated with the Vision for Electronic Marketing Company, providing a comprehensive online marketplace experience.</p>
-        </div>
-
-        <!-- OE-XPERT Card -->
-        <div class="card service-card" style="grid-column: span 3; display: flex; flex-direction: column;">
-            <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80" style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;" alt="OE-XPERT">
-            <div class="tag-container" style="display: flex; gap: 8px; margin-bottom: 15px;">
-                <span class="badge badge-filled" style="margin: 0; background: var(--primary-blue); color: white; border: none;">Software</span>
-            </div>
-            <h2>OE-XPERT</h2>
-            <p class="hero-desc" style="font-size: 0.95rem;">Provides complete control over your team's Operational Excellence Skill Analysis and puts your personal best to work towards achieving world-class manufacturing.</p>
-        </div>
-
-        <!-- CTA Card - Moved to end -->
-        <div class="card start-project-card" style="grid-column: span 3; order: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
-            <div style="background: rgba(255,255,255,0.15); width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
-            </div>
-            <h3 style="margin-bottom: 10px; font-weight: 700; font-size: 1.5rem;">Ready to Innovate?</h3>
-            <p style="font-size: 0.85rem; opacity: 0.85; margin-bottom: 20px;">Let's build your success story.</p>
-            <a href="contact_us.html" class="btn-book" style="background: white; color: var(--primary-blue); padding: 10px 20px; border-radius: 12px; text-decoration: none; font-weight: 700; display: inline-flex; align-items: center; gap: 8px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); white-space: nowrap; font-size: 0.8rem;">
-                Get in Touch <span style="font-weight: 400;">→</span>
-            </a>
-        </div>
-
-    </main>
-
-    <!-- Footer Component -->
-    <div id="footer"></div>
-</div>
-
-<script src="components.js"></script>
-<script src="common.js"></script>
-<script>
-    // Initialize components after DOM is ready
-    document.addEventListener('DOMContentLoaded', function() {
-        // Navigation
-        if (document.getElementById('navigation')) {
-            document.getElementById('navigation').innerHTML = createNavigation({
-                activeLink: 'case_studies.html',
-                ctaButton: {
-                    href: 'contact_us.html',
-                    text: "Let's Talk",
-                    style: 'border-radius: 12px; background: white; color: black; box-shadow: none;'
-                }
-            });
-            
-            // Initialize mobile menu after navigation is created
-            initMobileMenu();
-        }
-        
-        // Initialize animated numbers
-        initAnimatedNumbers();
-
-        // Footer with social links and legal links
-        if (document.getElementById('footer')) {
-            document.getElementById('footer').innerHTML = createFooter({
-                socialLinks: [
-                    { href: 'https://www.linkedin.com/company/innoveloper', name: 'LinkedIn', label: 'LinkedIn' },
-                    { href: 'https://www.instagram.com/innoveloper/', name: 'Instagram', label: 'Instagram' },
-                    { href: 'https://www.youtube.com/@Innoveloper', name: 'YouTube', label: 'YouTube' }
-                ],
-                legalLinks: [
-                    { href: 'privacy_policy.html', text: 'Privacy Policy' },
-                    { href: 'terms_of_service.html', text: 'Terms of Service' }
-                ]
-            });
-        }
-
-        // Process view functionality
-        const processCardBtn = document.getElementById('process-card-btn');
-        const processView = document.getElementById('process-view');
-        const caseStudiesMain = document.getElementById('case-studies-main');
-        const backBtn = document.getElementById('back-to-case-studies');
-        const footer = document.getElementById('footer');
-        const navigation = document.getElementById('navigation');
-
-        function showProcess(e) {
-            if (e) {
-                e.stopImmediatePropagation();
-                e.preventDefault();
-            }
-            
-            // In mobile, navigate to separate process page
-            if (window.innerWidth <= 768) {
-                window.location.href = 'our_process.html';
-                return;
-            }
-            
-            // Desktop: show inline
-            caseStudiesMain.style.display = 'none';
-            document.getElementById('hero-section').style.display = 'none';
-            processView.style.display = 'block';
-            footer.style.display = 'block';
-            if (navigation) navigation.style.display = 'none';
-            
-            // Initialize card glow effect for process view
-            setTimeout(() => {
-                initCardGlow();
-            }, 100);
-            
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        function hideProcess(e) {
-            if (e) {
-                e.stopImmediatePropagation();
-                e.preventDefault();
-            }
-            processView.style.display = 'none';
-            caseStudiesMain.style.display = 'grid';
-            document.getElementById('hero-section').style.display = 'block';
-            footer.style.display = 'block';
-            if (navigation) navigation.style.display = 'block';
-            window.scrollTo({ top: 0, behavior: 'smooth' });
-        }
-
-        if (processCardBtn) {
-            // Track touch start position to distinguish between taps and scrolls
-            let touchStartX = 0;
-            let touchStartY = 0;
-            let touchMoved = false;
-            let touchStartTime = 0;
-            
-            // Track touch start
-            processCardBtn.addEventListener('touchstart', function(e) {
-                touchStartX = e.touches[0].clientX;
-                touchStartY = e.touches[0].clientY;
-                touchMoved = false;
-                touchStartTime = Date.now();
-            }, { passive: true });
-            
-            // Track touch move to detect scrolling
-            processCardBtn.addEventListener('touchmove', function(e) {
-                if (touchStartTime > 0 && e.touches.length > 0) {
-                    const deltaX = Math.abs(e.touches[0].clientX - touchStartX);
-                    const deltaY = Math.abs(e.touches[0].clientY - touchStartY);
-                    // If touch moved more than 10px, it's a scroll, not a tap
-                    if (deltaX > 10 || deltaY > 10) {
-                        touchMoved = true;
-                    }
-                }
-            }, { passive: true });
-            
-            // Click handler with capture phase (for desktop)
-            processCardBtn.addEventListener('click', function(e) {
-                // Only handle click if it's not from a touch event
-                if (touchStartTime === 0 || (Date.now() - touchStartTime > 300)) {
-                    e.stopImmediatePropagation();
-                    e.preventDefault();
-                    showProcess(e);
-                }
-                // Reset touch tracking
-                touchMoved = false;
-                touchStartTime = 0;
-            }, true);
-            
-            // Touch end handler for mobile - only trigger if not scrolled
-            processCardBtn.addEventListener('touchend', function(e) {
-                if (touchStartTime > 0 && !touchMoved) {
-                    const touchDuration = Date.now() - touchStartTime;
-                    // Only trigger if it was a quick tap (< 500ms) and didn't move
-                    if (touchDuration < 500) {
-                        e.stopImmediatePropagation();
-                        e.preventDefault();
-                        showProcess(e);
-                    }
-                }
-                // Reset touch tracking
-                touchMoved = false;
-                touchStartTime = 0;
-            }, { passive: false, capture: true });
-            
-            // Hover effects for desktop
-            processCardBtn.addEventListener('mouseenter', function() {
-                this.style.transform = 'translateY(-2px)';
-                this.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)';
-            });
-            processCardBtn.addEventListener('mouseleave', function() {
-                this.style.transform = 'translateY(0)';
-                this.style.boxShadow = '';
-            });
-        }
-
-        if (backBtn) {
-            backBtn.addEventListener('click', hideProcess, true);
-            backBtn.addEventListener('touchstart', function(e) {
-                e.stopImmediatePropagation();
-                e.preventDefault();
-                hideProcess(e);
-            }, { passive: false, capture: true });
-            backBtn.addEventListener('mouseenter', function() {
-                this.style.background = 'rgba(255,255,255,0.1)';
-            });
-            backBtn.addEventListener('mouseleave', function() {
-                this.style.background = 'rgba(255,255,255,0.05)';
-            });
-        }
-
-        
-        // Initialize animated numbers
-        initAnimatedNumbers();
-    });
-    
-    // Initialize animated numbers function
-    function initAnimatedNumbers() {
-        const numberCards = document.querySelectorAll('.animated-number-card[data-number-value]');
-        
-        numberCards.forEach(card => {
-            const numberValue = parseFloat(card.getAttribute('data-number-value'));
-            const suffix = card.getAttribute('data-number-suffix') || '';
-            const numberElement = card.querySelector('.number-value');
-            
-            if (!numberElement) return;
-            
-            const duration = 2000; // 2 seconds
-            const steps = 60;
-            const increment = numberValue / steps;
-            const stepDuration = duration / steps;
-            let current = 0;
-            let step = 0;
-            
-            // Small delay to ensure DOM is ready
-            setTimeout(() => {
-                const timer = setInterval(() => {
-                    step++;
-                    current += increment;
-                    
-                    if (step >= steps) {
-                        current = numberValue;
-                        clearInterval(timer);
-                    }
-                    
-                    // Format the number
-                    let displayValue;
-                    if (suffix.includes('%')) {
-                        displayValue = Math.floor(current);
-                    } else {
-                        displayValue = Math.floor(current);
-                    }
-                    
-                    numberElement.textContent = displayValue;
-                }, stepDuration);
-            }, 100);
-        });
-    }
-</script>
+    <script src="components.js"></script>
+    <script src="common.js"></script>
+    <script>
+    // Initialize components after DOM is read          document.addEventListener('DOMContentLoaded', functi on()               // Navigatio              if (document.getElementById('navigation'))                   document.getElementById('navigation').innerHTML = createNavigation(                      activeLink: 'case_studies.html'                      ctaButton:                           href: 'contact_us.html'                          text: "Let's Talk"                          style: 'border-radius: 12px; background: white; color: black; box-shadow: none;                                        })                   // Initialize mobile menu after navigation is create                  initMobileMenu()                             // Initialize animated number              initAnimatedNumbers();              // Footer with social links and legal link              if (document.getElementById('footer'))                   document.getElementById('footer').innerHTML = createFooter(                      socialLinks:                           { href: 'https://www.linkedin.com/company/innoveloper', name: 'LinkedIn', label: 'LinkedIn' }                          { href: 'https://www.instagram.com/innoveloper/', name: 'Instagram', label: 'Instagram' }                          { href: 'https://www.youtube.com/@Innoveloper', name: 'YouTube', label: 'YouTube'                       ]                      legalLinks:                           { href: 'privacy_policy.html', text: 'Privacy Policy' }                          { href: 'terms_of_service.html', text: 'Terms of Service'                                         })              }              // Process view functionalit              const processCardBtn = document.getElementById('process-card-btn')              const processView = document.getElementById('process-view')              const caseStudiesMain = document.getElementById('case-studies-main')              const backBtn = document.getElementById('back-to-case-studies')              const footer = document.getElementById('footer')              const navigation = document.getElementById('navigation');              function showProcess(e)                   if (e)                       e.stopImmediatePropagation()                      e.preventDefault()                                     // In mobile, navigate to separate process pag                  if (window.innerWidth <= 768)                       window.location.href = 'our_process.html'                      return                                     // Desktop: show inlin                  caseStudiesMain.style.display = 'none'                  document.getElementById('hero-section').style.display = 'none'                  processView.style.display = 'block'                  footer.style.display = 'block'                  if (navigation) navigation.style.display = 'none'                   // Initialize card glow effect for process vie                  setTimeout(() =>                       initCardGlow()                  }, 100)                   window.scrollTo({ top: 0, behavior: 'smooth' })              }              function hideProcess(e)                   if (e)                       e.stopImmediatePropagation()                      e.preventDefault()                                    processView.style.display = 'none'                  caseStudiesMain.style.display = 'grid'                  document.getElementById('hero-section').style.display = 'block'                  footer.style.display = 'block'                  if (navigation) navigation.style.display = 'block'                  window.scrollTo({ top: 0, behavior: 'smooth' })              }              if (processCardBtn)                   // Track touch start position to distinguish between taps and scroll                  let touchStartX = 0                  let touchStartY = 0                  let touchMoved = false                  let touchStartTime = 0                   // Track touch star                  processCardBtn.addEventListener('touchstart', functi on(e)                       touchStartX = e.touches[0].clientX                      touchStartY = e.touches[0].clientY                      touchMoved = false                      touchStartTime = Date.now()                  }, { passive: true })                   // Track touch move to detect scrollin                  processCardBtn.addEventListener('touchmove', functi on(e)                       if (touchStartTime > 0 && e.touches.length > 0)                           const deltaX = Math.abs(e.touches[0].clientX - touchStartX)                          const deltaY = Math.abs(e.touches[0].clientY - touchStartY)                          // If touch moved more than 10px, it's a scroll, not a ta                          if (deltaX > 10 || deltaY > 10)                               touchMoved = true                                                                  }, { passive: true })                   // Click handler with capture phase (for desktop                  processCardBtn.addEventListener('click', functi on(e)                       // Only handle click if it's not from a touch even                      if (touchStartTime === 0 || (Date.now() - touchStartTime > 300))                           e.stopImmediatePropagation()                          e.preventDefault()                          showProcess(e)                                            // Reset touch trackin                      touchMoved = false                      touchStartTime = 0                  }, true)                   // Touch end handler for mobile - only trigger if not scrolle                  processCardBtn.addEventListener('touchend', functi on(e)                       if (touchStartTime > 0 && !touchMoved)                           const touchDuration = Date.now() - touchStartTime                          // Only trigger if it was a quick tap (< 500ms) and didn't mov                          if (touchDuration < 500)                               e.stopImmediatePropagation()                              e.preventDefault()                              showProcess(e)                                                                      // Reset touch trackin                      touchMoved = false                      touchStartTime = 0                  }, { passive: false, capture: true })                   // Hover effects for deskto                  processCardBtn.addEventListener('mouseenter', functi on()                       this.style.transform = 'translateY(-2px)'                      this.style.boxShadow = '0 10px 30px rgba(0,0,0,0.3)'                  })                  processCardBtn.addEventListener('mouseleave', functi on()                       this.style.transform = 'translateY(0)'                      this.style.boxShadow = ''                  })              }              if (backBtn)                   backBtn.addEventListener('click', hideProcess, true)                  backBtn.addEventListener('touchstart', functi on(e)                       e.stopImmediatePropagation()                      e.preventDefault()                      hideProcess(e)                  }, { passive: false, capture: true })                  backBtn.addEventListener('mouseenter', functi on()                       this.style.background = 'rgba(255,255,255,0.1)'                  })                  backBtn.addEventListener('mouseleave', functi on()                       this.style.background = 'rgba(255,255,255,0.05)'                  })              }               // Initialize animated number              initAnimatedNumbers()          })           // Initialize animated numbers functio          function initAnimatedNumbers()               const numberCards = document.querySelectorAll('.animated-number-card[data-number-value]')               numberCards.forEach(card =>                   const numberValue = parseFloat(card.getAttribute('data-number-value'))                  const suffix = card.getAttribute('data-number-suffix') || ''                  const numberElement = card.querySelector('.number-value')                   if (!numberElement) return                   const duration = 2000; // 2 second                  const steps = 60                  const increment = numberValue / steps                  const stepDuration = duration / steps                  let current = 0                  let step = 0                   // Small delay to ensure DOM is read                  setTimeout(() =>                       const timer = setInterval(() =>                           step++                          current += increment                           if (step >= steps)                               current = numberValue                              clearInterval(timer)                                                     // Format the numbe                          let displayValue                          if (suffix.includes('%'))                               displayValue = Math.floor(current)                          } else                               displayValue = Math.floor(current)                                                     numberElement.textContent = displayValue                      }, stepDuration)                  }, 100)              })          }
+    </script>
 
 </body>
+
 </html>

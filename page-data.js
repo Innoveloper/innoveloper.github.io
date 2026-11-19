@@ -27,7 +27,7 @@ const PAGE_DATA = {
       {
         icon: '🚀',
         label: 'PROJECTS SHIPPED',
-        value: '5+',
+        value: '10+',
         subtext: '+12% YoY',
         type: 'progress'
       },
