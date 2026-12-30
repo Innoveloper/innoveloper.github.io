@@ -83,10 +83,8 @@
         /* Consistent image framing, tag spacing, and description alignment */
         #case-studies-main .card > img {
             width: 100% !important;
-            aspect-ratio: 16 / 10;
             height: auto !important;
-            object-fit: cover;
-            object-position: top center;
+            object-fit: contain;
             border-radius: 16px;
             margin-bottom: 20px;
             border: 1px solid rgba(255, 255, 255, 0.08);
@@ -167,8 +165,6 @@
             }
 
             #case-studies-main .card.featured-case-study > img {
-                aspect-ratio: 4 / 3;
-                object-position: center;
                 margin-bottom: 0;
             }
 
@@ -270,12 +266,11 @@
                 flex-direction: column !important;
             }
 
-            /* Ensure images scale properly */
+            /* Ensure images scale properly without cropping */
             #case-studies-main .card > img {
                 width: 100% !important;
-                aspect-ratio: 16 / 10;
                 height: auto !important;
-                object-fit: cover;
+                object-fit: contain;
                 border-radius: 14px;
                 margin-bottom: 16px;
             }
