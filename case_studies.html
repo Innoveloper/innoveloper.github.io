@@ -71,7 +71,54 @@
         }
 
         #case-studies-main .card {
-            transition: opacity 0.3s ease, transform 0.3s ease;
+            transition: opacity 0.3s ease, transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        #case-studies-main .card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(59, 130, 246, 0.35);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+        }
+
+        /* Consistent image framing, tag spacing, and description alignment */
+        #case-studies-main .card > img {
+            width: 100% !important;
+            aspect-ratio: 16 / 10;
+            height: auto !important;
+            object-fit: cover;
+            object-position: top center;
+            border-radius: 16px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background: rgba(255, 255, 255, 0.02);
+        }
+
+        #case-studies-main .card .tag-container {
+            margin-top: 0;
+            margin-bottom: 14px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        #case-studies-main .card h2 {
+            font-size: 1.65rem;
+            line-height: 1.25;
+            margin-bottom: 12px !important;
+        }
+
+        #case-studies-main .card .hero-desc {
+            max-width: none;
+            padding: 0;
+            font-size: 0.95rem;
+            line-height: 1.65;
+        }
+
+        #case-studies-main .card.start-project-card {
+            align-items: center !important;
+            justify-content: center !important;
+            text-align: center !important;
+            padding: 40px 32px;
         }
 
         /* Responsive grid adjustments - Desktop - Flexible Bento Grid */
@@ -91,6 +138,7 @@
                 display: flex;
                 flex-direction: column;
                 height: 100%;
+                padding: 32px;
             }
 
             /* Testimonial card - adjusted for content */
@@ -101,21 +149,48 @@
 
             /* Process and Retention cards - medium height */
             #case-studies-main .card[id="process-card-btn"],
-            #case-studies-main .card[style*="User Retention"] {
+            #case-studies-main .card[data-number-value] {
                 grid-row: span 1;
-                min-height: 250px;
+                min-height: 240px;
             }
 
-            /* Large case study cards - adjusted for content without images */
+            /* Flagship full-width case study (Copiet) */
+            #case-studies-main .card.featured-case-study {
+                grid-column: span 12;
+                display: grid !important;
+                grid-template-columns: 1.15fr 1fr;
+                gap: 36px;
+                align-items: center;
+                padding: 36px;
+                border-color: rgba(59, 130, 246, 0.3);
+                background: linear-gradient(135deg, rgba(13, 18, 30, 0.85) 0%, rgba(17, 24, 39, 0.65) 100%);
+            }
+
+            #case-studies-main .card.featured-case-study > img {
+                aspect-ratio: 4 / 3;
+                object-position: center;
+                margin-bottom: 0;
+            }
+
+            #case-studies-main .card.featured-case-study h2 {
+                font-size: 2.2rem;
+            }
+
+            /* Large case study cards */
             #case-studies-main .card[style*="grid-column: span 6"]:not(:first-child) {
                 grid-row: span 1;
                 min-height: auto;
             }
 
             /* Small case study cards */
-            #case-studies-main .card[style*="grid-column: span 3"]:not([id="process-card-btn"]):not([style*="User Retention"]) {
+            #case-studies-main .card[style*="grid-column: span 3"]:not([id="process-card-btn"]):not([data-number-value]) {
                 grid-row: span 1;
-                min-height: 350px;
+                min-height: 360px;
+                padding: 28px;
+            }
+
+            #case-studies-main .card[style*="grid-column: span 3"] h2 {
+                font-size: 1.4rem;
             }
 
             /* Cards with row direction - adjusted for content */
@@ -134,21 +209,23 @@
         /* Tablet adjustments */
         @media (max-width: 1024px) and (min-width: 769px) {
             #case-studies-main {
-                grid-template-columns: repeat(6, 1fr);
-                gap: 20px;
+                grid-template-columns: repeat(6, 1fr) !important;
+                gap: 20px !important;
             }
 
-            #case-studies-main .card[style*="grid-column: span 6"] {
+            #case-studies-main .card {
+                min-height: auto;
+                padding: 28px;
+            }
+
+            #case-studies-main .card[style*="grid-column: span 6"],
+            #case-studies-main .card[style*="grid-column: span 12"],
+            #case-studies-main .card.featured-case-study {
                 grid-column: span 6 !important;
             }
 
             #case-studies-main .card[style*="grid-column: span 3"] {
                 grid-column: span 3 !important;
-            }
-
-            /* Ensure cards maintain proper layout */
-            #case-studies-main .card {
-                min-height: auto;
             }
 
             #case-studies-main .card[style*="flex-direction: row"] {
@@ -159,10 +236,20 @@
 
         /* Mobile adjustments */
         @media (max-width: 768px) {
+            .hero-section {
+                padding: 24px 0 36px;
+            }
+
+            .main-title {
+                font-size: clamp(2rem, 8vw, 2.75rem);
+                line-height: 1.15;
+                margin-bottom: 14px;
+            }
+
             #case-studies-main {
                 display: flex !important;
                 flex-direction: column;
-                gap: 16px;
+                gap: 16px !important;
             }
 
             #case-studies-main .card {
@@ -171,6 +258,12 @@
                 display: flex;
                 flex-direction: column;
                 order: 0;
+                padding: 20px;
+                border-radius: 20px;
+            }
+
+            #case-studies-main .card:hover {
+                transform: none;
             }
 
             #case-studies-main .card[style*="flex-direction: row"] {
@@ -178,37 +271,47 @@
             }
 
             /* Ensure images scale properly */
-            #case-studies-main .card img {
-                width: 100%;
-                height: auto;
-                max-height: 250px;
+            #case-studies-main .card > img {
+                width: 100% !important;
+                aspect-ratio: 16 / 10;
+                height: auto !important;
                 object-fit: cover;
+                border-radius: 14px;
+                margin-bottom: 16px;
             }
 
-            /* Adjust card padding for mobile */
-            #case-studies-main .card {
-                padding: 20px;
-            }
-
-            /* Ensure text is readable */
             #case-studies-main .card h2 {
-                font-size: 1.5rem;
+                font-size: 1.35rem;
+                margin-bottom: 10px !important;
             }
 
+            #case-studies-main .card .hero-desc,
             #case-studies-main .card p {
-                font-size: 0.9rem;
+                font-size: 0.92rem;
+                line-height: 1.55;
+                padding: 0;
+            }
+
+            .testimonial-quote {
+                font-size: 1.2rem;
+                padding: 0 !important;
+            }
+
+            .stat-number {
+                font-size: 2.75rem;
             }
 
             /* Ensure CTA card appears at end */
             #case-studies-main .card[style*="order: 999"] {
                 order: 999;
+                padding: 32px 20px;
             }
         }
 
         /* Small mobile adjustments */
         @media (max-width: 480px) {
             #case-studies-main {
-                gap: 12px;
+                gap: 14px !important;
             }
 
             #case-studies-main .card {
@@ -216,7 +319,7 @@
             }
 
             #case-studies-main .card h2 {
-                font-size: 1.3rem;
+                font-size: 1.25rem;
             }
         }
 
@@ -462,6 +565,43 @@
                 </div>
             </div>
 
+            <!-- Copiet Flagship Card -->
+            <div class="card featured-case-study" style="grid-column: span 12;">
+                <img src="image/copiet.innoveloper.com_.png"
+                    style="width: 100%; height: auto; object-position: center; border-radius: 16px;"
+                    alt="Copiet is a streamlined web application designed for busy shopkeepers who want to eliminate the clutter of manual file management.">
+                <div style="display: flex; flex-direction: column; justify-content: center;">
+                    <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px;">
+                        <span class="badge badge-filled"
+                            style="margin: 0; background: var(--primary-blue); color: white; border: none;">Flagship Project</span>
+                        <span class="badge" style="margin: 0;">Web App</span>
+                        <span class="badge" style="margin: 0;">SaaS</span>
+                        <span class="badge" style="margin: 0;">QR Print Tech</span>
+                    </div>
+                    <h2 style="margin-bottom: 14px;">Copiet</h2>
+                    <p class="hero-desc" style="font-size: 1rem; line-height: 1.7; margin-bottom: 20px;">
+                        Copiet is our flagship smart printing shop management platform developed by Innoveloper in
+                        Ahmedabad. Customers scan a QR code or order online from anywhere to upload PDFs, documents,
+                        and images with custom print specs — while shopkeepers receive, manage, and print orders
+                        instantly. A practical, zero-friction solution built to modernize print shops across India.
+                    </p>
+                    <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,0.08);">
+                        <div>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: white;">Zero Friction</div>
+                            <div style="font-size: 0.78rem; color: var(--text-dim);">QR Upload &amp; Print</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: white;">Real-Time</div>
+                            <div style="font-size: 0.78rem; color: var(--text-dim);">Order &amp; Spec Tracking</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 1.25rem; font-weight: 700; color: white;">End-to-End</div>
+                            <div style="font-size: 0.78rem; color: var(--text-dim);">Shopkeeper Dashboard</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Raktacare Card -->
             <div class="card"
                 style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
@@ -518,26 +658,6 @@
                     supplements. Innoveloper executed a complete Shopify store redesign coupled with advanced
                     functionality built in Shopify Liquid — engineering customized product feature sections, dynamic
                     nutrition facts, bundle upsells, and a frictionless checkout flow.
-                </p>
-            </div>
-
-            <!-- Raktacare Card -->
-            <div class="card"
-                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
-                <img src="image/raktacare-poster.png"
-                    alt="RaktaCare blood donation app developed by Innoveloper using Kotlin Multiplatform"
-                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
-
-                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
-                    <span class="badge" style="margin:0;">Healthcare</span>
-                    <span class="badge" style="margin:0;">KMP</span>
-                    <span class="badge" style="margin:0;">Cross-Platform</span>
-                </div>
-                <h2 style="margin-bottom: 15px;">Raktacare</h2>
-                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">
-                    RaktaCare is a cross-platform blood donation app built by Innoveloper using Kotlin Multiplatform
-                    (KMP). It connects blood donors with patients in emergency across India, solving a critical
-                    healthcare problem with modern mobile technology.
                 </p>
             </div>
 
@@ -600,40 +720,6 @@
                 </p>
             </div>
 
-            <!-- Sonik Mobility Card -->
-            <div class="card"
-                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
-                <img src="image/sonik-mobility-poster.png"
-                    alt="Sonik Mobility EV charger app built by Innoveloper for electric vehicle owners in India"
-                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;">
-
-                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
-                    <span class="badge" style="margin:0;">EV</span>
-                </div>
-                <h2 style="margin-bottom: 15px;">Sonik Mobility</h2>
-                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">Sonik Mobility is committed to
-                    establishing the largest network of EV chargers in India. Our app allows users to locate fast
-                    charging stations, charge their EVs, make hassle-free payments, leave reviews, and connect with
-                    other plug-in EV vehicle owners.</p>
-            </div>
-
-            <!-- Copiet Card -->
-            <div class="card" style="grid-column: span 3; display: flex; flex-direction: column;">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80"
-                    style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;"
-                    alt="Copiet is a streamlined web application designed for busy shopkeepers who want to eliminate the clutter of manual file management.">
-                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
-                    <span class="badge badge-filled"
-                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Web App</span>
-                </div>
-                <h2>Copiet</h2>
-                <p class="hero-desc" style="font-size: 0.95rem;">
-                    Copiet is a smart printing shop management web app developed by Innoveloper in Ahmedabad. Customers
-                    scan a QR code to upload PDFs and images — the shopkeeper receives and prints instantly. A
-                    practical, no-friction solution for print shops across India.
-                </p>
-            </div>
-
             <!-- Diyara Card -->
             <div class="card"
                 style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
@@ -672,51 +758,77 @@
                 </p>
             </div>
 
-            <!-- Baghdadi Sooq Card -->
-            <!-- Copiet Card -->
-            <div class="card" style="grid-column: span 3; display: flex; flex-direction: column;">
-                <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&q=80"
-                    style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;"
-                    alt="Baghdadi Sooq">
-                <img src="image/copiet.innoveloper.com_.png"
+            <!-- Trace Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/trace.jpg"
                     style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
-                    alt="Copiet is a streamlined web application designed for busy shopkeepers who want to eliminate the clutter of manual file management.">
+                    alt="Trace voice-first productivity and task orchestration platform">
                 <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
                     <span class="badge badge-filled"
-                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">E-Commerce</span>
-                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Web App</span>
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Product</span>
+                    <span class="badge" style="margin:0;">Voice &amp; AI</span>
                 </div>
-                <h2>Baghdadi Sooq</h2>
-                <p class="hero-desc" style="font-size: 0.95rem;">An e-shopping application in Iraq affiliated with the
-                    Vision for Electronic Marketing Company, providing a comprehensive online marketplace experience.
-                <h2>Copiet</h2>
-                <p class="hero-desc" style="font-size: 0.95rem;">
-                    Copiet is a smart printing shop management web app developed by Innoveloper in Ahmedabad. Customers
-                    scan a QR code to upload PDFs and images — the shopkeeper receives and prints instantly. A
-                    practical, no-friction solution for print shops across India.
-                </p>
+                <h2 style="margin-bottom: 15px;">Trace</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">A minimal, distraction-free web
+                    experience for Trace — a voice-first capture and task orchestration platform.</p>
             </div>
 
+            <!-- Offset Pixel Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/offsetpixel.jpg"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="Offset Pixel commercial printing press and packaging website">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Printing</span>
+                    <span class="badge" style="margin:0;">Packaging</span>
+                    <span class="badge" style="margin:0;">Web Design</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Offset Pixel</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">A modern printing shop website built
+                    for Offset Pixel in Ahmedabad, showcasing Pantone-precision offset printing, custom packaging and
+                    brochure solutions, finishing options, and instant quotation inquiries.</p>
+            </div>
 
+            <!-- Heal and Weave Card -->
+            <div class="card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
+                <img src="image/healandweave.jpg"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
+                    alt="Heal and Weave home furnishings, hospital textiles, and private label manufacturing website">
+                <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
+                    <span class="badge badge-filled"
+                        style="margin: 0; background: var(--primary-blue); color: white; border: none;">Textiles</span>
+                    <span class="badge" style="margin:0;">E-Commerce</span>
+                    <span class="badge" style="margin:0;">Private Label</span>
+                </div>
+                <h2 style="margin-bottom: 15px;">Heal and Weave</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">An e-commerce and B2B storefront for
+                    Heal and Weave, specializing in Home Furnishings, Hospital &amp; Clinic Textiles, and Private Label
+                    Manufacturing — highlighting 100% cotton bedding and medical-grade textile ranges.</p>
+            </div>
 
             <!-- OE-XPERT Card -->
-            <div class="card service-card" style="grid-column: span 3; display: flex; flex-direction: column;">
+            <div class="card service-card"
+                style="grid-column: span 6; display: flex; flex-direction: column; justify-content: flex-start;">
                 <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&q=80"
-                    style="width: 100%; height: 200px; object-fit: cover; border-radius: 16px; margin-bottom: 20px;"
+                    style="width: 100%; height: auto; border-radius: 16px; margin-bottom: 20px;"
                     alt="OE-XPERT">
                 <div class="tag-container" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 15px;">
                     <span class="badge badge-filled"
                         style="margin: 0; background: var(--primary-blue); color: white; border: none;">Software</span>
                 </div>
-                <h2>OE-XPERT</h2>
-                <p class="hero-desc" style="font-size: 0.95rem;">Provides complete control over your team's Operational
-                    Excellence Skill Analysis and puts your personal best to work towards achieving world-class
-                    manufacturing.</p>
+                <h2 style="margin-bottom: 15px;">OE-XPERT</h2>
+                <p class="hero-desc" style="font-size: 0.95rem; line-height: 1.6;">Provides complete control over your
+                    team's Operational Excellence Skill Analysis and puts your personal best to work towards achieving
+                    world-class manufacturing.</p>
             </div>
 
             <!-- CTA Card - Moved to end -->
             <div class="card start-project-card"
-                style="grid-column: span 3; order: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
+                style="grid-column: span 12; order: 999; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;">
                 <div
                     style="background: rgba(255,255,255,0.15); width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin-bottom: 20px;">
                     <svg width="22" height="22" viewBox="0 0 24 24" fill="white">
