@@ -6,13 +6,13 @@
 // Navigation Configuration
 const NAV_CONFIG = {
   links: [
-    { href: 'about.html', text: 'About Us' },
-    { href: 'services.html', text: 'Services' },
-    { href: 'case_studies.html', text: 'Case Studies' },
-    { href: 'contact_us.html', text: 'Contact Us' }
+    { href: 'about', text: 'About Us' },
+    { href: 'services', text: 'Services' },
+    { href: 'case_studies', text: 'Case Studies' },
+    { href: 'contact_us', text: 'Contact Us' }
   ],
   logo: {
-    href: 'index.html',
+    href: '/',
     text: 'Innoveloper',
     icon: '∞',
     light: 'image/Logo Light.svg',
@@ -30,13 +30,14 @@ const NAV_CONFIG = {
 function createNavigation(options = {}) {
   const { 
     activeLink = '', 
-    ctaButton = { href: 'contact_us.html', text: "Let's Talk", style: 'border-radius: 50px; background: var(--primary-blue); color: white; box-shadow: none;' },
+    ctaButton = { href: 'contact_us', text: "Let's Talk", style: 'border-radius: 50px; background: var(--primary-blue); color: white; box-shadow: none;' },
     showCTA = true,
     centered = false // Center the navigation
   } = options;
   
+  const normalizedActive = activeLink.replace(/\.html$/, '').replace(/^\//, '');
   const navLinks = NAV_CONFIG.links.map(link => 
-    `<a href="${link.href}" ${link.href === activeLink ? 'class="active"' : ''}>${link.text}</a>`
+    `<a href="${link.href}" ${link.href === normalizedActive ? 'class="active"' : ''}>${link.text}</a>`
   ).join('\n      ');
 
   const ctaButtonHTML = showCTA 
@@ -65,7 +66,7 @@ function createNavigation(options = {}) {
   <div class="mobile-drawer">
     <div class="mobile-nav-links">
       ${NAV_CONFIG.links.map(link => 
-        `<a href="${link.href}" ${link.href === activeLink ? 'class="active"' : ''}>${link.text}</a>`
+        `<a href="${link.href}" ${link.href === normalizedActive ? 'class="active"' : ''}>${link.text}</a>`
       ).join('\n      ')}
     </div>
     ${ctaButtonHTML}

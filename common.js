@@ -6,6 +6,42 @@
 /// Initialize PostHog (stubbed in development mode to prevent local event tracking)
 const isDev = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1' || window.location.protocol === 'file:';
 
+// Remove .html extension from the browser address bar in production (GitHub Pages)
+if (!isDev && window.location.pathname.endsWith('.html')) {
+  const cleanPath = window.location.pathname === '/index.html'
+    ? '/'
+    : window.location.pathname.slice(0, -5);
+  window.history.replaceState(null, '', cleanPath + window.location.search + window.location.hash);
+}
+
+// In local dev servers (which don't auto-resolve extensionless .html routes), map clean URLs to .html
+if (isDev) {
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const link = e.target.closest('a[href]');
+    if (!link) return;
+
+    const href = link.getAttribute('href');
+    if (!href || href.startsWith('#') || href.startsWith('http') || href.startsWith('mailto:') || href.startsWith('tel:')) return;
+
+    const [pathPart, hashPart] = href.split('#');
+    const [cleanPath, queryPart] = pathPart.split('?');
+    if (!cleanPath) return;
+
+    if (cleanPath === '/') {
+      e.preventDefault();
+      window.location.href = 'index.html' + (queryPart ? '?' + queryPart : '') + (hashPart ? '#' + hashPart : '');
+      return;
+    }
+
+    if (!cleanPath.includes('.')) {
+      e.preventDefault();
+      const normalized = cleanPath.replace(/^\//, '');
+      window.location.href = normalized + '.html' + (queryPart ? '?' + queryPart : '') + (hashPart ? '#' + hashPart : '');
+    }
+  });
+}
+
 if (isDev) {
   const createMock = (name = 'posthog') => {
     return new Proxy(() => { }, {

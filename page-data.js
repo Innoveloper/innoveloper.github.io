@@ -12,12 +12,12 @@ const PAGE_DATA = {
       backgroundImage: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&q=80',
       buttons: [
         {
-          href: 'contact_us.html',
+          href: 'contact_us',
           text: 'Start a Project →',
           style: 'padding: 16px 32px; border-radius: 14px;'
         },
         {
-          href: 'case_studies.html',
+          href: 'case_studies',
           text: 'View Case Studies',
           style: 'background: rgba(255,255,255,0.05); box-shadow: none; border: 1px solid var(--card-border);'
         }
